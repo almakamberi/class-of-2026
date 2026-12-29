@@ -1,0 +1,1 @@
+__d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),Object.defineProperty(e,"default",{enumerable:!0,get:function(){return s}});var t=r(d[0]),n=r(d[1]),u=r(d[2]);function s(){const{session:s}=(0,n.useAuth)();return s?(0,u.jsx)(t.Redirect,{href:"/(tabs)"}):(0,u.jsx)(t.Redirect,{href:"/(auth)/login"})}},779,[785,789,6]);

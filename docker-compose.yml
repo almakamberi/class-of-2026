@@ -1,0 +1,8 @@
+# docker compose up -d   ->  http://localhost:8080/class-of-2026/
+services:
+  web:
+    build: .
+    image: class-of-2026
+    ports:
+      - "8080:80"
+    restart: unless-stopped

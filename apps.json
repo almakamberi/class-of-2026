@@ -1,0 +1,41 @@
+{
+  "built": {
+    "Diar Dragusha": "apps/diar-dragusha/",
+    "Drin Vllasi": "apps/drin-vllasi/",
+    "Ensar Sahiti": "apps/ensar-sahiti/",
+    "Erjon Benquku": "apps/erjon-benquku/",
+    "Amir Spahiu": "apps/amir-spahiu/",
+    "Dalmat Shabani": "apps/dalmat-shabani/",
+    "Olis Jashari": "apps/olis-jashari/",
+    "Medina Berisha": "apps/medina-berisha/",
+    "Amar Buzoku": "apps/amar-buzoku/",
+    "Ari Sheqiri": "apps/ari-sheqiri/",
+    "Yll Berisha": "apps/yll-berisha/",
+    "Yll Gashi": "apps/yll-gashi/",
+    "Olsa Pireva": "apps/olsa-pireva/",
+    "Shpat Berisha": "apps/shpat-berisha/",
+    "Dren Kryeziu": "apps/dren-kryeziu/",
+    "Melika Aliu": "apps/melika-aliu/",
+    "Daris Ahmeti": "apps/daris-ahmeti/",
+    "Usame Mjekiqi": "apps/usame-mjekiqi/",
+    "Nina Kurhasani": "apps/nina-kurhasani/",
+    "Yll Ahmeti": "apps/yll-ahmeti/",
+    "Anes Shefki Vitija": "apps/anes-shefki-vitija/",
+    "Olti Kajtazi": "apps/olti-kajtazi/",
+    "Lisa Bekim Suliq": "apps/lisa-bekim-suliq/",
+    "Yll Jusufi": "apps/yll-jusufi/",
+    "Liburn Jahaj": "apps/liburn-jahaj/",
+    "Amant Zabeli": "apps/amant-zabeli/",
+    "Bled Hoxha": "apps/bled-hoxha/"
+  },
+  "left": {
+    "Leart Obertinca": "desktop app, not a phone build",
+    "Gerti Calaj": "desktop app, not a phone build",
+    "Robert Haxhiu": "desktop app, not a phone build",
+    "Nil Bakija": "desktop app, not a phone build",
+    "Yll Bilalli": "its build contains a private API token",
+    "Deon Beka": "needs its own backend server",
+    "Drilon Latifi": "desktop app, not a phone build",
+    "Erit Govori": "desktop app, not a phone build"
+  }
+}
