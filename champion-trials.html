@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<title>Champion Trials</title>
+<meta name="claude:search" content="Champion Trials i Shkollës Digjitale: edicionet e garës ku nxënësit nga disa vende prezantojnë projektet para jurisë dhe publikut. Champion Trials 2026 me 57 projekte në 4 shtëpi, edicionet e tjera së shpejti. A student competition editions page with house patterns and pixel-art students, in Albanian, English and German.">
+<meta name="description" content="Champion Trials i Shkollës Digjitale: 2026 me 57 projekte nga 4 vende.">
+<meta property="og:title" content="Champion Trials · Shkolla Digjitale">
+<meta property="og:description" content="Champion Trials 2026: 57 projekte, 4 shtëpi.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<meta property="og:image" content="img/class-photo.jpg">
+</head>
+<body data-page="ct" data-title="nav.ct">
+<section class="s" style="padding-top:clamp(40px,5vw,72px)"><div class="wrap">
+  <div class="label" data-i18n="ct.label"></div>
+  <div class="split"><h1 class="h2" data-i18n="ct.h"></h1><p class="lead" data-i18n="ct.lead"></p></div>
+  <article class="feature" style="box-shadow:10px 10px 0 var(--purple)">
+    <div class="art ctart" aria-hidden="true"><div class="pat-eng"></div><div class="pat-speed"></div><div class="pat-shadow"></div><div class="pat-hip"></div></div>
+    <div class="fx">
+      <div class="yr">2026</div>
+      <h3 data-i18n="ct.2026.h"></h3>
+      <p data-i18n="ct.2026.p"></p>
+      <div class="acts"><a class="btn" href="champion-trials-2026.html" data-i18n="ct.2026.go"></a></div>
+    </div>
+  </article>
+  <div class="pix" data-seed="4" style="margin-top:28px"></div>
+  <h3 class="sub" data-i18n="ct.other"></h3>
+  <div class="years" id="eds"></div>
+</div></section>
+<script src="i18n.js"></script>
+<script>
+{
+  // Edicionet e ardhshme: kur të jenë gati, bëj një faqe si champion-trials-2026.html.
+  const SOON = [2027];
+  const draw = () => {
+    document.getElementById('eds').innerHTML = SOON.map(y =>
+      '<div class="ysoon"><b>' + y + '</b><span>' + t('soon') + '</span><p>' + t('ct.soon.p') + '</p></div>').join('');
+  };
+  document.addEventListener('langchange', draw); draw();
+}
+</script>
+<script src="pixel.js"></script>
+</body>
+</html>
