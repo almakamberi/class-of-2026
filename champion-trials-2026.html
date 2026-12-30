@@ -2,8 +2,8 @@
 <html lang="sq">
 <head>
 <title>Champion Trials 2026</title>
-<meta name="claude:search" content="Champion Trials 2026 i Shkollës Digjitale: 57 projekte nxënësish nga 13 qytete në Kosovë, Shqipëri, Maqedoni të Veriut dhe Egjipt, në katër shtëpi (Engineers, Speedster, Shadow, Hipster), me vendin në votimin e publikut dhe notën e jurisë. A competition results page with podium, filters and search, in Albanian, English and German.">
-<meta name="description" content="Champion Trials 2026: 57 projekte, 4 shtëpi, votimi i publikut dhe notat e jurisë.">
+<meta name="claude:search" content="Champion Trials 2026 i Shkollës Digjitale: 57 projekte nxënësish nga 13 qytete në Kosovë, Shqipëri, Maqedoni të Veriut dhe Egjipt, në katër shtëpi (Engineers, Speedster, Shadow, Hipster), me vendin në votimin e publikut. A competition results page with podium, filters and search, in Albanian, English and German.">
+<meta name="description" content="Champion Trials 2026: 57 projekte, 4 shtëpi, votimi i publikut.">
 <meta property="og:title" content="Champion Trials 2026 · Shkolla Digjitale">
 <meta property="og:description" content="57 projekte, 4 shtëpi.">
 <meta charset="utf-8">
@@ -78,7 +78,7 @@
     $('list').innerHTML = list.length ? list.map(s => '<article class="ctc"><div class="band ' + HC[s.house][1] + '"></div><div class="b">' +
       '<div class="who">' + esc(s.name) + ' · ' + where(s) + '</div><h3>' + esc(s.project) + '</h3><div class="meta">' + chip(s.house) +
       (s.place ? '<span class="num">' + esc(t('ct26.place')) + ' <b>' + s.place + '</b> · ' + num(s.votes) + ' ' + esc(t('ct26.votes')) + '</span>' : '<span class="num">' + esc(t('ct26.novote')) + '</span>') +
-      (s.score != null ? '<span class="num">' + esc(t('ct26.score')) + ' <b>' + s.score.toFixed(1) + '</b>/10</span>' : '') + '</div></div></article>').join('')
+      '</div></div></article>').join('')
       : '<p class="empty">' + esc(t('ct26.empty')) + '</p>';
   };
   document.querySelectorAll('.tools button').forEach(b => b.addEventListener('click', () => {

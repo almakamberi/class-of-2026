@@ -8,7 +8,6 @@ window.CT2026 = [
   "city": "Tirana",
   "place": 1,
   "placeHouse": 1,
-  "score": 4.83,
   "votes": 1334
  },
  {
@@ -19,7 +18,6 @@ window.CT2026 = [
   "city": "Peja",
   "place": 2,
   "placeHouse": 1,
-  "score": 4.33,
   "votes": 935
  },
  {
@@ -30,7 +28,6 @@ window.CT2026 = [
   "city": "Debar",
   "place": 3,
   "placeHouse": 2,
-  "score": 8.0,
   "votes": 847
  },
  {
@@ -41,7 +38,6 @@ window.CT2026 = [
   "city": "Prizreni",
   "place": 4,
   "placeHouse": 1,
-  "score": 6.33,
   "votes": 782
  },
  {
@@ -52,7 +48,6 @@ window.CT2026 = [
   "city": "Kumanovo",
   "place": 5,
   "placeHouse": 3,
-  "score": 3.0,
   "votes": 724
  },
  {
@@ -63,7 +58,6 @@ window.CT2026 = [
   "city": "Skopje",
   "place": 6,
   "placeHouse": 4,
-  "score": 3.0,
   "votes": 556
  },
  {
@@ -74,7 +68,6 @@ window.CT2026 = [
   "city": "Peja",
   "place": 7,
   "placeHouse": 2,
-  "score": 7.67,
   "votes": 543
  },
  {
@@ -85,7 +78,6 @@ window.CT2026 = [
   "city": "Kumanovo",
   "place": 8,
   "placeHouse": 2,
-  "score": 6.33,
   "votes": 536
  },
  {
@@ -96,7 +88,6 @@ window.CT2026 = [
   "city": "Skopje",
   "place": 9,
   "placeHouse": 3,
-  "score": 6.67,
   "votes": 507
  },
  {
@@ -107,7 +98,6 @@ window.CT2026 = [
   "city": "Skopje",
   "place": 10,
   "placeHouse": 1,
-  "score": 6.83,
   "votes": 471
  },
  {
@@ -118,7 +108,6 @@ window.CT2026 = [
   "city": "Debar",
   "place": 11,
   "placeHouse": 3,
-  "score": 8.33,
   "votes": 385
  },
  {
@@ -129,7 +118,6 @@ window.CT2026 = [
   "city": "Peja",
   "place": 12,
   "placeHouse": 4,
-  "score": 5.33,
   "votes": 384
  },
  {
@@ -140,7 +128,6 @@ window.CT2026 = [
   "city": "Peja",
   "place": 13,
   "placeHouse": 2,
-  "score": 6.67,
   "votes": 374
  },
  {
@@ -151,7 +138,6 @@ window.CT2026 = [
   "city": "Tirana",
   "place": 14,
   "placeHouse": 4,
-  "score": 4.0,
   "votes": 275
  },
  {
@@ -162,7 +148,6 @@ window.CT2026 = [
   "city": "Tetovo",
   "place": 15,
   "placeHouse": 3,
-  "score": 8.33,
   "votes": 264
  },
  {
@@ -173,7 +158,6 @@ window.CT2026 = [
   "city": "Prizreni",
   "place": 16,
   "placeHouse": 5,
-  "score": 5.5,
   "votes": 259
  },
  {
@@ -184,7 +168,6 @@ window.CT2026 = [
   "city": "Gjilan",
   "place": 17,
   "placeHouse": 5,
-  "score": 4.5,
   "votes": 248
  },
  {
@@ -195,7 +178,6 @@ window.CT2026 = [
   "city": "Prishtina",
   "place": 18,
   "placeHouse": 5,
-  "score": 7.67,
   "votes": 232
  },
  {
@@ -206,7 +188,6 @@ window.CT2026 = [
   "city": "Prishtina",
   "place": 19,
   "placeHouse": 6,
-  "score": 9.33,
   "votes": 229
  },
  {
@@ -217,7 +198,6 @@ window.CT2026 = [
   "city": "Tetovo",
   "place": 20,
   "placeHouse": 6,
-  "score": 7.33,
   "votes": 208
  },
  {
@@ -228,7 +208,6 @@ window.CT2026 = [
   "city": "Gjilan",
   "place": 21,
   "placeHouse": 6,
-  "score": 6.17,
   "votes": 195
  },
  {
@@ -239,7 +218,6 @@ window.CT2026 = [
   "city": "Tetovo",
   "place": 22,
   "placeHouse": 7,
-  "score": 9.0,
   "votes": 189
  },
  {
@@ -250,7 +228,6 @@ window.CT2026 = [
   "city": "Kumanovo",
   "place": 23,
   "placeHouse": 7,
-  "score": 5.5,
   "votes": 162
  },
  {
@@ -261,7 +238,6 @@ window.CT2026 = [
   "city": "Prizreni",
   "place": 24,
   "placeHouse": 4,
-  "score": 7.17,
   "votes": 148
  },
  {
@@ -272,7 +248,6 @@ window.CT2026 = [
   "city": "Struga",
   "place": 25,
   "placeHouse": 5,
-  "score": 5.67,
   "votes": 128
  },
  {
@@ -283,7 +258,6 @@ window.CT2026 = [
   "city": "Suhareka",
   "place": 25,
   "placeHouse": 8,
-  "score": 5.17,
   "votes": 128
  },
  {
@@ -294,7 +268,6 @@ window.CT2026 = [
   "city": "Suhareka",
   "place": 27,
   "placeHouse": 6,
-  "score": 5.17,
   "votes": 112
  },
  {
@@ -305,7 +278,6 @@ window.CT2026 = [
   "city": "Prishtina",
   "place": 28,
   "placeHouse": 7,
-  "score": 7.17,
   "votes": 108
  },
  {
@@ -316,7 +288,6 @@ window.CT2026 = [
   "city": "Debar",
   "place": 29,
   "placeHouse": 8,
-  "score": 7.0,
   "votes": 103
  },
  {
@@ -327,7 +298,6 @@ window.CT2026 = [
   "city": "Gjilan",
   "place": 30,
   "placeHouse": 9,
-  "score": 4.5,
   "votes": 100
  },
  {
@@ -338,7 +308,6 @@ window.CT2026 = [
   "city": "Skopje",
   "place": 30,
   "placeHouse": 9,
-  "score": 5.0,
   "votes": 100
  },
  {
@@ -349,7 +318,6 @@ window.CT2026 = [
   "city": "Struga",
   "place": 32,
   "placeHouse": 10,
-  "score": 5.33,
   "votes": 94
  },
  {
@@ -360,7 +328,6 @@ window.CT2026 = [
   "city": "Prishtina",
   "place": 32,
   "placeHouse": 7,
-  "score": 8.0,
   "votes": 94
  },
  {
@@ -371,7 +338,6 @@ window.CT2026 = [
   "city": "Suhareka",
   "place": 34,
   "placeHouse": 8,
-  "score": 6.17,
   "votes": 86
  },
  {
@@ -382,7 +348,6 @@ window.CT2026 = [
   "city": "Prizreni",
   "place": 35,
   "placeHouse": 8,
-  "score": 7.83,
   "votes": 81
  },
  {
@@ -393,7 +358,6 @@ window.CT2026 = [
   "city": "Tirana",
   "place": 36,
   "placeHouse": 9,
-  "score": 4.33,
   "votes": 80
  },
  {
@@ -404,7 +368,6 @@ window.CT2026 = [
   "city": "Debar",
   "place": 36,
   "placeHouse": 9,
-  "score": 5.67,
   "votes": 80
  },
  {
@@ -415,7 +378,6 @@ window.CT2026 = [
   "city": "Tetovo",
   "place": 38,
   "placeHouse": 11,
-  "score": 6.0,
   "votes": 71
  },
  {
@@ -426,7 +388,6 @@ window.CT2026 = [
   "city": "Suhareka",
   "place": 39,
   "placeHouse": 10,
-  "score": 2.0,
   "votes": 44
  },
  {
@@ -437,7 +398,6 @@ window.CT2026 = [
   "city": "Durrës",
   "place": 40,
   "placeHouse": 10,
-  "score": 6.17,
   "votes": 41
  },
  {
@@ -448,7 +408,6 @@ window.CT2026 = [
   "city": "Struga",
   "place": 41,
   "placeHouse": 11,
-  "score": 4.33,
   "votes": 25
  },
  {
@@ -459,7 +418,6 @@ window.CT2026 = [
   "city": "Durrës",
   "place": 42,
   "placeHouse": 12,
-  "score": 5.0,
   "votes": 20
  },
  {
@@ -470,7 +428,6 @@ window.CT2026 = [
   "city": "Struga",
   "place": 43,
   "placeHouse": 11,
-  "score": 3.33,
   "votes": 13
  },
  {
@@ -481,7 +438,6 @@ window.CT2026 = [
   "city": "Tirana",
   "place": 44,
   "placeHouse": 10,
-  "score": 6.17,
   "votes": 11
  },
  {
@@ -492,7 +448,6 @@ window.CT2026 = [
   "city": "Durrës",
   "place": 45,
   "placeHouse": 11,
-  "score": 5.17,
   "votes": 9
  },
  {
@@ -503,7 +458,6 @@ window.CT2026 = [
   "city": "Gjilan",
   "place": 46,
   "placeHouse": 12,
-  "score": 5.33,
   "votes": 8
  },
  {
@@ -514,7 +468,6 @@ window.CT2026 = [
   "city": "Egypt",
   "place": 47,
   "placeHouse": 13,
-  "score": 4.5,
   "votes": 0
  },
  {
@@ -525,7 +478,6 @@ window.CT2026 = [
   "city": "Egypt",
   "place": 47,
   "placeHouse": 12,
-  "score": 5.5,
   "votes": 0
  },
  {
@@ -536,7 +488,6 @@ window.CT2026 = [
   "city": "Durrës",
   "place": null,
   "placeHouse": null,
-  "score": null,
   "votes": 0
  },
  {
@@ -547,7 +498,6 @@ window.CT2026 = [
   "city": "Durrës",
   "place": null,
   "placeHouse": null,
-  "score": null,
   "votes": 0
  },
  {
@@ -558,7 +508,6 @@ window.CT2026 = [
   "city": "Suhareka",
   "place": null,
   "placeHouse": null,
-  "score": null,
   "votes": 0
  },
  {
@@ -569,7 +518,6 @@ window.CT2026 = [
   "city": "Suhareka",
   "place": null,
   "placeHouse": null,
-  "score": null,
   "votes": 0
  },
  {
@@ -580,7 +528,6 @@ window.CT2026 = [
   "city": "Suhareka",
   "place": null,
   "placeHouse": null,
-  "score": null,
   "votes": 0
  },
  {
@@ -591,7 +538,6 @@ window.CT2026 = [
   "city": "Egypt",
   "place": null,
   "placeHouse": null,
-  "score": null,
   "votes": 0
  },
  {
@@ -602,7 +548,6 @@ window.CT2026 = [
   "city": "Suhareka",
   "place": null,
   "placeHouse": null,
-  "score": null,
   "votes": 0
  },
  {
@@ -613,7 +558,6 @@ window.CT2026 = [
   "city": "Egypt",
   "place": null,
   "placeHouse": null,
-  "score": null,
   "votes": 0
  },
  {
@@ -624,7 +568,6 @@ window.CT2026 = [
   "city": "Suhareka",
   "place": null,
   "placeHouse": null,
-  "score": null,
   "votes": 0
  }
 ];
