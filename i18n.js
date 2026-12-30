@@ -26,9 +26,9 @@
       'p.nserver': 'Ky projekt punon me serverin e vet, ndaj këtu tregohet me foto. E pamë live në Demo Day.', 'p.ntab': 'Ky aplikacion ruan të dhënat në një databazë brenda shfletuesit, ndaj hapet në një skedë më vete: prek "Hape aplikacionin".',
       // champion trials
       'ct.label': 'Champion Trials', 'ct.h': 'Champion Trials', 'ct.lead': 'Gara ku nxënësit e Shkollës Digjitale nga disa vende prezantojnë projektet e tyre para publikut.',
-      'ct.2026.h': 'Champion Trials 2026', 'ct.2026.p': '57 projekte · 4 shtëpi · Kosovë, Shqipëri, Maqedoni e Veriut, Egjipt', 'ct.2026.go': 'Shiko garën →', 'ct.other': 'Edicionet e tjera', 'ct.soon.p': 'Edicioni i ardhshëm po përgatitet.',
-      'ct26.hero': '<em>Champion Trials 2026</em>57 projekte, 4 shtëpi.', 'ct26.hero.p': 'Nxënës nga 13 qytete prezantuan projektet e tyre. Publiku votoi për të preferuarin.',
-      'ct26.top': 'Vendet e para në votimin e publikut', 'ct26.all': 'Të gjitha projektet', 'ct26.houses': 'Të gjitha shtëpitë', 'ct26.q': 'Kërko nxënës, projekt ose qytet',
+      'ct.2026.h': 'Champion Trials 2026', 'ct.2026.p': '57 projekte · 4 houses · Kosovë, Shqipëri, Maqedoni e Veriut, Egjipt', 'ct.2026.go': 'Shiko garën →', 'ct.other': 'Edicionet e tjera', 'ct.soon.p': 'Edicioni i ardhshëm po përgatitet.',
+      'ct26.hero': '<em>Champion Trials 2026</em>57 projekte, 4 houses.', 'ct26.hero.p': 'Nxënës nga 13 qytete prezantuan projektet e tyre. Publiku votoi për të preferuarin.',
+      'ct26.top': 'Vendet e para në votimin e publikut', 'ct26.all': 'Të gjitha projektet', 'ct26.houses': 'Të gjitha houses', 'ct26.q': 'Kërko nxënës, projekt ose qytet',
       'ct26.votes': 'vota', 'ct26.place': 'Vendi', 'ct26.novote': 'Jo në votim', 'ct26.st1': 'projekte', 'ct26.st2': 'qytete', 'ct26.st3': 'vende', 'ct26.empty': 'Asnjë projekt nuk përputhet.',
     },
     en: {

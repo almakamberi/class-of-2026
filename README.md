@@ -56,7 +56,7 @@ Student names, projects, descriptions and how-to steps are in `data.js`. Sample 
 | `index.html` | Klasa e 2026: foto, totali, lista me 35 emra |
 | `projects.html` | Projektet: kliko një kartë dhe aplikacioni hapet live |
 | `champion-trials.html` | Edicionet e Champion Trials: 2026 i pari, 2027 "Së shpejti" |
-| `champion-trials-2026.html` | 57 projektet e Champion Trials 2026 sipas shtëpive (të dhënat te `ct-2026.js`) |
+| `champion-trials-2026.html` | 57 projektet e Champion Trials 2026 sipas houses (të dhënat te `ct-2026.js`) |
 
 **Gjuhët (SQ / EN / DE):** butonat në menu. Tekstet e faqeve janë te `i18n.js`, tekstet e projekteve te `i18n-data.js`. Lidhja `?lang=en` ose `?lang=de` hap faqen drejt në atë gjuhë.
 
