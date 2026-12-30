@@ -1,0 +1,134 @@
+/* Klasa e 2026: e njëjta ndjesi si shkolladigjitale.com */
+:root{--navy:#00004E;--ink:#10131A;--mut:#555B6B;--lime:#9CDD2E;--lime-ink:#061200;--grey:#F3F4F6;--line:#E5E7EE;--purple:#9C51E8;--red:#FF2E30;--blue:#0F8CFA;--orange:#F59E0B;--black:#030303}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip;color-scheme:light}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;line-height:1.02;font-weight:800;letter-spacing:-.055em}
+:focus-visible{outline:3px solid var(--purple);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(4vw,16px)}
+
+/* shiriti lart, si në faqen e shkollës */
+.ticker{background:var(--navy);color:#fff;font-size:12.5px;font-weight:700;overflow:hidden;white-space:nowrap;display:flex;align-items:center;gap:16px;padding:8px 0 8px 16px}
+.ticker .run{display:flex;gap:40px;animation:run 40s linear infinite;flex:none;width:max-content;padding-right:40px}
+.ticker .run span{flex:none}
+.ticker .tw{flex:1;overflow:hidden}
+.ticker .run span b{color:var(--lime)}
+.ticker .btn{flex:none;position:relative;margin-right:12px;min-height:34px;padding:6px 14px;font-size:13px}
+@keyframes run{to{transform:translateX(-50%)}}
+
+/* menyja: kartë e bardhë që qëndron lart */
+.top{position:sticky;top:0;z-index:20;padding:0 max(2vw,10px)}
+.top .bar{max-width:1320px;margin:0 auto;background:#fff;border-radius:0 0 20px 20px;box-shadow:0 22px 42px rgba(15,23,42,.12),0 7px 16px rgba(15,23,42,.05);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 22px;min-height:68px}
+.logo{display:flex;align-items:center}
+.logo img{height:38px;width:auto}
+.logo.fb{background:var(--navy);border-radius:10px;padding:6px 10px}
+.top nav{display:flex;align-items:center;gap:2px;flex-wrap:wrap}
+.top nav a{text-decoration:none;font-size:12.5px;font-weight:600;text-transform:uppercase;letter-spacing:.02em;padding:10px 11px;border-radius:8px}
+.top nav a:hover,.top nav a[aria-current=page]{background:var(--grey)}
+.top nav a.btn{margin-left:8px;text-transform:uppercase;font-size:12px;letter-spacing:.06em}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 20px;border-radius:5px;border:0;background:var(--lime);color:var(--lime-ink);font:700 15px "Plus Jakarta Sans",sans-serif;text-decoration:none;cursor:pointer}
+.btn.dark{background:var(--navy);color:#fff}
+.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+/* butoni i bardhë me shigjetë në katror lime, si "Regjistrohu" në ballinë */
+.pill{display:inline-flex;align-items:center;gap:12px;background:#fff;color:var(--ink);text-decoration:none;font-weight:700;border-radius:12px;padding:6px 6px 6px 20px;min-height:52px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.pill i{display:grid;place-items:center;width:40px;height:40px;border-radius:8px;background:var(--lime);font-style:normal;font-size:18px}
+
+/* kreu: foto në kartë të rrumbullakët */
+.hero{padding:14px max(2vw,10px) 0}
+.hero .card{position:relative;max-width:1320px;margin:0 auto;border-radius:28px;overflow:hidden;color:#fff;background:var(--navy);min-height:min(80vh,720px);display:flex;align-items:flex-end;justify-content:center;text-align:center}
+.hero .card>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.hero .card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,40,.15) 0%,rgba(0,0,40,.5) 45%,rgba(0,0,40,.92) 100%)}
+.hero .in{position:relative;z-index:1;padding:48px 20px 52px;display:flex;flex-direction:column;align-items:center}
+.hero h1{font-size:clamp(44px,7.4vw,96px)}
+.hero h1 em{display:block;color:var(--lime);font-style:italic}
+.hero p{font-size:clamp(16px,1.6vw,19px);max-width:46ch;margin:18px 0 26px;color:#E6E8F5}
+
+/* pjesët */
+section.s{padding-block:clamp(56px,7vw,110px)}
+section.grey{background:var(--grey)}
+.label{font-size:12.5px;font-weight:800;color:var(--purple);letter-spacing:.08em;text-transform:uppercase;margin-bottom:12px}
+.h2{font-size:clamp(36px,5.2vw,64px)}
+.lead{color:var(--mut);font-size:17px;max-width:60ch;margin:16px 0 0}
+.lead em{font-weight:700;color:var(--ink)}
+.split{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:end}
+
+/* kartat me shifra, si "200,000+ / 4 sisteme / 90%+" */
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:28px;padding:26px 26px 22px}
+section.grey .stat{background:#fff}
+.stat b{display:block;font-size:clamp(40px,4.6vw,56px);font-weight:800;letter-spacing:-.05em;line-height:1}
+.stat:nth-child(1) b{color:var(--purple)}.stat:nth-child(2) b{color:#5FA80F}.stat:nth-child(3) b{color:var(--orange)}
+.stat strong{display:block;margin:10px 0 6px;font-size:16px}
+.stat span{color:var(--mut);font-size:14px}
+.stat a{display:inline-block;margin-top:14px;font-size:14px;font-weight:700;text-decoration:none}
+.stat:nth-child(1) a{color:var(--purple)}.stat:nth-child(2) a{color:#5FA80F}.stat:nth-child(3) a{color:var(--orange)}
+
+/* lista e të diplomuarve */
+.names{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(230px,100%),1fr));gap:12px;margin-top:36px;padding:0;list-style:none}
+.names a{display:flex;align-items:center;gap:14px;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px 14px;min-height:64px;transition:transform .15s,box-shadow .15s}
+.names a:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(15,23,42,.08)}
+.names .av{flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-weight:800;color:#fff;font-size:15px}
+.names b{display:block;font-size:15px;line-height:1.25}
+.names small{color:var(--mut);font-size:13px}
+
+/* projektet */
+.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:34px 0 30px}
+.tools button{font:700 14px "Plus Jakarta Sans",sans-serif;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:99px;padding:10px 16px;min-height:44px;cursor:pointer}
+.tools button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.tools input{font:16px "Plus Jakarta Sans",sans-serif;border:1px solid var(--line);border-radius:99px;padding:10px 18px;min-height:44px;width:min(280px,100%);margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(270px,100%),1fr));gap:28px 22px}
+.pcard{background:#fff;border:2px solid var(--ink);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;box-shadow:8px 8px 0 var(--c);cursor:pointer;transition:transform .15s,box-shadow .15s;text-align:left;font:inherit;color:inherit;padding:0}
+.pcard:hover{transform:translate(-2px,-2px);box-shadow:10px 10px 0 var(--c)}
+.shot{height:280px;background:var(--c);display:flex;align-items:flex-end;justify-content:center;padding:20px 20px 0;overflow:hidden;border-bottom:2px solid var(--ink);position:relative}
+.phone{width:140px;border:6px solid #0B0C14;border-bottom:0;border-radius:24px 24px 0 0;overflow:hidden;background:#0B0C14}
+.phone img{width:100%;height:254px;object-fit:cover;object-position:top}
+.desk{width:100%;align-self:center;margin-bottom:20px}
+.desk .scr{border:6px solid #0B0C14;border-radius:10px;overflow:hidden;background:#0B0C14}
+.desk img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.soon{align-self:center;margin-bottom:20px;font-size:24px;font-weight:800;letter-spacing:-.04em;color:#fff;text-align:center}
+.live{position:absolute;top:12px;left:12px;background:#fff;color:var(--ink);font-size:13px;font-weight:700;border-radius:99px;padding:4px 10px;border:2px solid var(--ink)}
+.live::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#16A34A;margin-right:6px}
+.pbody{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
+.who{font-size:14px;color:var(--mut);font-weight:700}
+.pbody h3{font-size:24px;margin:4px 0 8px}
+.pbody p{margin:0 0 14px;font-size:15px;color:var(--mut)}
+.go{margin-top:auto;font-weight:700;font-size:15px;color:var(--navy)}
+.empty{grid-column:1/-1;text-align:center;color:var(--mut);padding:40px}
+
+/* dritarja e projektit */
+dialog{border:0;padding:0;max-width:min(1120px,95vw);width:100%;border-radius:28px;background:#fff;color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,40,.72)}
+.dlg{display:grid;grid-template-columns:auto minmax(0,1fr);gap:30px;padding:26px;align-items:start}
+.dlg.wide{grid-template-columns:minmax(0,1fr)}
+.stage{display:flex;justify-content:center}
+.dev{height:min(740px,80vh);aspect-ratio:9/19;border:10px solid #0B0C14;border-radius:38px;overflow:hidden;background:#0B0C14}
+.dev iframe,.mon iframe{width:100%;height:100%;border:0;background:#fff;display:block}
+.mon{width:100%;aspect-ratio:16/9.5;max-height:64vh;border:10px solid #0B0C14;border-radius:14px;overflow:hidden;background:#0B0C14}
+.big{max-height:70vh;width:auto;border:2px solid var(--ink);border-radius:16px}
+.info h3{font-size:clamp(30px,3.6vw,44px);margin:6px 0 12px}
+.info>p{color:var(--mut)}
+.steps{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:8px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;align-items:start;background:var(--grey);border-radius:14px;padding:10px 12px;font-size:15px}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:30px;height:30px;border-radius:8px;background:var(--lime);font-weight:800;font-size:14px}
+.note{font-size:14px;background:#F7F1FD;color:#4B1D7A;border-radius:12px;padding:10px 14px;margin-top:12px}
+.info .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.x{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:0;background:var(--grey);font-size:22px;cursor:pointer;z-index:2}
+
+/* thirrja në fund dhe fundi i faqes, si në shkolladigjitale.com */
+footer{background:var(--black);color:#fff;padding:clamp(56px,7vw,96px) 0 28px;margin-top:0}
+footer .cta{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:end;padding-bottom:48px;border-bottom:1px solid rgba(255,255,255,.14)}
+footer h2{font-size:clamp(40px,6vw,80px)}
+footer h2 em{color:var(--lime);font-style:italic}
+footer .links{display:flex;flex-wrap:wrap;gap:8px 26px;padding-top:26px;font-size:14px}
+footer .links a{text-decoration:none;color:#C9CCD6}
+footer .links a:hover{color:#fff}
+footer .end{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center;margin-top:26px;color:#8A8FA0;font-size:13px}
+footer .end img{height:30px;width:auto}
+
+@media(max-width:1020px){.top nav a:not(.btn):not([aria-current]){display:none}}
+@media(max-width:900px){.stats{grid-template-columns:minmax(0,1fr)}.split{grid-template-columns:minmax(0,1fr)}.dlg{grid-template-columns:minmax(0,1fr)}.dev{height:min(640px,72vh)}footer .cta{grid-template-columns:minmax(0,1fr)}.tools input{margin-left:0}}
+@media(max-width:620px){.top nav a[aria-current]{display:none}.ticker .btn{display:none}dialog{max-width:100vw;max-height:100vh;border-radius:0}.dlg{padding:16px;gap:16px}.hero .card{border-radius:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pcard,.names a{transition:none}.ticker .run{animation:none}}

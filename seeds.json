@@ -1,0 +1,113 @@
+{
+ "Diar Dragusha": {
+  "seed": {
+   "diars-movies:favorites": "[{\"id\":\"animation-2\",\"title\":\"Coco\",\"year\":2018,\"category\":\"Animation\",\"rating\":7.9,\"runtime\":88,\"poster\":\"https://m.media-amazon.com/images/M/MV5BYjQ5NjM0Y2YtNjZkNC00ZDhkLWJjMWItN2QyNzFkMDE3ZjAxXkEyXkFqcGdeQXVyODIxMzk5NjA@._V1_SX300.jpg\",\"imdbId\":\"tt2380307\",\"overview\":\"A animation movie selected from a public movie API. Open the details page to see rating, runtime, category and related movies.\"},{\"id\":\"family-2\",\"title\":\"Inside Out\",\"year\":2019,\"category\":\"Family\",\"rating\":7.7,\"runtime\":95,\"poster\":\"https://m.media-amazon.com/images/M/MV5BOTgxMDQwMDk0OF5BMl5BanBnXkFtZTgwNjU5OTg2NDE@._V1_SX300.jpg\",\"imdbId\":\"tt2096673\",\"overview\":\"A family movie selected from a public movie API. Open the details page to see rating, runtime, category and related movies.\"},{\"id\":\"action-adventure-2\",\"title\":\"Mad Max: Fury Road\",\"year\":2019,\"category\":\"Action\",\"rating\":8.7,\"runtime\":95,\"poster\":\"https://m.media-amazon.com/images/M/MV5BN2EwM2I5OWMtMGQyMi00Zjg1LWJkNTctZTdjYTA4OGUwZjMyXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_SX300.jpg\",\"imdbId\":\"tt1392190\",\"overview\":\"A action movie selected from a public movie API. Open the details page to see rating, runtime, category and related movies.\"},{\"id\":\"classic-5\",\"title\":\"Casablanca\",\"year\":2022,\"category\":\"Classic\",\"rating\":8.1,\"runtime\":116,\"poster\":\"https://m.media-amazon.com/images/M/MV5BY2IzZGY2YmEtYzljNS00NTM5LTgwMzUtMzM1NjQ4NGI0OTk0XkEyXkFqcGdeQXVyNDYyMDk5MTU@._V1_SX300.jpg\",\"imdbId\":\"tt0034583\",\"overview\":\"A classic movie selected from a public movie API. Open the details page to see rating, runtime, category and related movies.\"},{\"id\":\"animation-5\",\"title\":\"Zootopia\",\"year\":2021,\"category\":\"Animation\",\"rating\":8.2,\"runtime\":109,\"poster\":\"https://m.media-amazon.com/images/M/MV5BOTMyMjEyNzIzMV5BMl5BanBnXkFtZTgwNzIyNjU0NzE@._V1_SX300.jpg\",\"imdbId\":\"tt2948356\",\"overview\":\"A animation movie selected from a public movie API. Open the details page to see rating, runtime, category and related movies.\"},{\"id\":\"comedy-6\",\"title\":\"The Big Sick\",\"year\":2023,\"category\":\"Comedy\",\"rating\":8.1,\"runtime\":123,\"poster\":\"https://m.media-amazon.com/images/M/MV5BZWM4YzZjOTEtZmU5ZS00ZTRkLWFiNjAtZTEwNzIzMDM5MjdmXkEyXkFqcGdeQXVyNDg2MjUxNjM@._V1_SX300.jpg\",\"imdbId\":\"tt5462602\",\"overview\":\"A comedy movie selected from a public movie API. Open the details page to see rating, runtime, category and related movies.\"}]"
+  }
+ },
+ "Erjon Benquku": {
+  "seed": {}
+ },
+ "Olis Jashari": {
+  "seed": {
+   "fs.signed": "[\"A\",\"B\",\"C\",\"L\",\"O\",\"V\",\"Y\"]",
+   "fs.best": "5"
+  }
+ },
+ "Ari Sheqiri": {
+  "seed": {}
+ },
+ "Olsa Pireva": {
+  "seed": {}
+ },
+ "Melika Aliu": {
+  "seed": {}
+ },
+ "Nina Kurhasani": {
+  "seed": {}
+ },
+ "Olti Kajtazi": {
+  "seed": {}
+ },
+ "Liburn Jahaj": {
+  "seed": {}
+ },
+ "Drin Vllasi": {
+  "seed": {}
+ },
+ "Amir Spahiu": {
+  "seed": {}
+ },
+ "Medina Berisha": {
+  "seed": {}
+ },
+ "Yll Berisha": {
+  "seed": {
+   "expenses": "[{\"id\":\"1798100000015\",\"title\":\"Drekë me shokë në Prishtinë\",\"amount\":14.5,\"category\":\"Food\",\"note\":\"Qebapa dhe ajran\",\"date\":\"2026-12-29T11:00:00.000Z\"},{\"id\":\"1798100000014\",\"title\":\"Bileta e autobusit Prishtinë - Prizren\",\"amount\":4,\"category\":\"Transport\",\"note\":\"Fundjavë në Prizren\",\"date\":\"2026-12-27T11:00:00.000Z\"},{\"id\":\"1798100000013\",\"title\":\"Dhurata për Vitin e Ri\",\"amount\":65,\"category\":\"Shopping\",\"note\":\"Për familjen\",\"date\":\"2026-12-23T11:00:00.000Z\"},{\"id\":\"1798100000012\",\"title\":\"Fatura e rrymës\",\"amount\":42.8,\"category\":\"Bills\",\"note\":\"\",\"date\":\"2026-12-18T11:00:00.000Z\"},{\"id\":\"1798100000011\",\"title\":\"Kurs programimi - libra\",\"amount\":28,\"category\":\"Education\",\"note\":\"\",\"date\":\"2026-12-14T11:00:00.000Z\"},{\"id\":\"1798100000010\",\"title\":\"Kinema në Albi Mall\",\"amount\":9,\"category\":\"Entertainment\",\"note\":\"Dy bileta\",\"date\":\"2026-12-09T11:00:00.000Z\"},{\"id\":\"1798100000009\",\"title\":\"Blerje ushqimore në Viva Fresh\",\"amount\":37.6,\"category\":\"Food\",\"note\":\"\",\"date\":\"2026-12-05T11:00:00.000Z\"},{\"id\":\"1798100000008\",\"title\":\"Barnatore\",\"amount\":12.3,\"category\":\"Health\",\"note\":\"Vitamina\",\"date\":\"2026-12-02T11:00:00.000Z\"},{\"id\":\"1798100000007\",\"title\":\"Interneti mujor\",\"amount\":20,\"category\":\"Bills\",\"note\":\"\",\"date\":\"2026-11-15T11:00:00.000Z\"},{\"id\":\"1798100000006\",\"title\":\"Patika të reja\",\"amount\":59.9,\"category\":\"Shopping\",\"note\":\"\",\"date\":\"2026-11-07T11:00:00.000Z\"},{\"id\":\"1798100000005\",\"title\":\"Kafe dhe ëmbëlsira\",\"amount\":11.2,\"category\":\"Food\",\"note\":\"\",\"date\":\"2026-10-21T11:00:00.000Z\"},{\"id\":\"1798100000004\",\"title\":\"Kartela mujore e autobusit\",\"amount\":15,\"category\":\"Transport\",\"note\":\"\",\"date\":\"2026-10-03T11:00:00.000Z\"},{\"id\":\"1798100000003\",\"title\":\"Palestra\",\"amount\":25,\"category\":\"Health\",\"note\":\"Anëtarësimi mujor\",\"date\":\"2026-09-10T11:00:00.000Z\"},{\"id\":\"1798100000002\",\"title\":\"Fletore dhe lapsa\",\"amount\":18.4,\"category\":\"Education\",\"note\":\"Fillimi i shkollës\",\"date\":\"2026-09-01T11:00:00.000Z\"},{\"id\":\"1798100000001\",\"title\":\"Koncert në Gjakovë\",\"amount\":20,\"category\":\"Entertainment\",\"note\":\"\",\"date\":\"2026-08-19T11:00:00.000Z\"}]",
+   "budget": "900"
+  }
+ },
+ "Shpat Berisha": {
+  "seed": {}
+ },
+ "Daris Ahmeti": {
+  "seed": {}
+ },
+ "Yll Ahmeti": {
+  "seed": {}
+ },
+ "Lisa Bekim Suliq": {
+  "seed": {
+   "users": "[{\"id\":\"1798000000000\",\"name\":\"Arta Krasniqi\",\"email\":\"arta@example.com\",\"password\":\"demo1234\",\"createdAt\":\"2026-12-01T10:00:00.000Z\"}]",
+   "currentUser": "{\"id\":\"1798000000000\",\"name\":\"Arta Krasniqi\",\"email\":\"arta@example.com\",\"password\":\"demo1234\",\"createdAt\":\"2026-12-01T10:00:00.000Z\"}",
+   "favorites:1798000000000": "[{\"id\":\"1\",\"title\":\"Pancakes\",\"category\":\"Breakfast\",\"image\":\"https://source.unsplash.com/1200x800/?pancakes\",\"fallbackImage\":\"https://loremflickr.com/1200/800/Pancakes,Breakfast,food?lock=1\",\"ingredients\":[\"Ingredients for Pancakes\",\"Eggs\",\"Milk or dairy alternative\",\"Salt\",\"Black pepper\",\"Fresh herbs\"],\"instructions\":\"Prep all ingredients for Pancakes. Cook or assemble using your preferred breakfast method. Season to taste and serve fresh.\"},{\"id\":\"10\",\"title\":\"Greek salad\",\"category\":\"Salads\",\"image\":\"https://source.unsplash.com/1200x800/?greek-salad\",\"fallbackImage\":\"https://loremflickr.com/1200/800/Greek%20salad,Salads,food?lock=10\",\"ingredients\":[\"Ingredients for Greek salad\",\"Olive oil\",\"Salt\",\"Black pepper\",\"Garlic\",\"Fresh herbs (optional)\"],\"instructions\":\"Prep all ingredients for Greek salad. Cook or assemble using your preferred salads method. Season to taste and serve fresh.\"},{\"id\":\"22\",\"title\":\"Carbonara\",\"category\":\"Pasta & Noodles\",\"image\":\"https://source.unsplash.com/1200x800/?carbonara\",\"fallbackImage\":\"https://loremflickr.com/1200/800/Carbonara,Pasta%20%26%20Noodles,food?lock=22\",\"ingredients\":[\"Ingredients for Carbonara\",\"Olive oil\",\"Salt\",\"Black pepper\",\"Garlic\",\"Fresh herbs (optional)\"],\"instructions\":\"Prep all ingredients for Carbonara. Cook or assemble using your preferred pasta & noodles method. Season to taste and serve fresh.\"},{\"id\":\"74\",\"title\":\"Tiramisu\",\"category\":\"Desserts\",\"image\":\"https://source.unsplash.com/1200x800/?tiramisu\",\"fallbackImage\":\"https://loremflickr.com/1200/800/Tiramisu,Desserts,food?lock=74\",\"ingredients\":[\"Ingredients for Tiramisu\",\"Flour\",\"Sugar\",\"Butter\",\"Eggs\",\"Vanilla extract\"],\"instructions\":\"Prep all ingredients for Tiramisu. Cook or assemble using your preferred desserts method. Season to taste and serve fresh.\"}]",
+   "posts:1798000000000": "[{\"id\":\"1798300000002\",\"title\":\"Flia e gjyshes\",\"notes\":\"E pjekëm nën saç, shtresë pas shtrese. U hëngr me kos dhe mjaltë.\",\"rating\":5,\"photoUrl\":\"\",\"createdAt\":\"2026-12-27T13:00:00.000Z\"},{\"id\":\"1798300000001\",\"title\":\"Pite me spinaq\",\"notes\":\"Doli shumë e mirë, herën tjetër shtoj më shumë djathë.\",\"rating\":4,\"photoUrl\":\"\",\"createdAt\":\"2026-12-13T12:00:00.000Z\"}]"
+  }
+ },
+ "Bled Hoxha": {
+  "seed": {
+   "studymate.v1": "[{\"kind\":\"orari\",\"id\":\"1798200000000\",\"subject\":\"Matematikë\",\"note\":\"\",\"grade\":\"\",\"day\":0,\"date\":\"15.01.2027\",\"time\":\"08:00\",\"done\":false,\"remind\":false,\"notification\":null,\"due\":null},{\"kind\":\"orari\",\"id\":\"1798200000001\",\"subject\":\"Gjuhë shqipe\",\"note\":\"\",\"grade\":\"\",\"day\":0,\"date\":\"15.01.2027\",\"time\":\"09:40\",\"done\":false,\"remind\":false,\"notification\":null,\"due\":null},{\"kind\":\"orari\",\"id\":\"1798200000002\",\"subject\":\"Informatikë\",\"note\":\"\",\"grade\":\"\",\"day\":1,\"date\":\"15.01.2027\",\"time\":\"08:50\",\"done\":false,\"remind\":false,\"notification\":null,\"due\":null},{\"kind\":\"orari\",\"id\":\"1798200000003\",\"subject\":\"Fizikë\",\"note\":\"\",\"grade\":\"\",\"day\":1,\"date\":\"15.01.2027\",\"time\":\"10:30\",\"done\":false,\"remind\":false,\"notification\":null,\"due\":null},{\"kind\":\"orari\",\"id\":\"1798200000004\",\"subject\":\"Gjuhë angleze\",\"note\":\"\",\"grade\":\"\",\"day\":2,\"date\":\"15.01.2027\",\"time\":\"08:00\",\"done\":false,\"remind\":false,\"notification\":null,\"due\":null},{\"kind\":\"orari\",\"id\":\"1798200000005\",\"subject\":\"Histori\",\"note\":\"\",\"grade\":\"\",\"day\":2,\"date\":\"15.01.2027\",\"time\":\"11:20\",\"done\":false,\"remind\":false,\"notification\":null,\"due\":null},{\"kind\":\"orari\",\"id\":\"1798200000006\",\"subject\":\"Programim\",\"note\":\"\",\"grade\":\"\",\"day\":3,\"date\":\"15.01.2027\",\"time\":\"09:00\",\"done\":false,\"remind\":false,\"notification\":null,\"due\":null},{\"kind\":\"orari\",\"id\":\"1798200000007\",\"subject\":\"Biologji\",\"note\":\"\",\"grade\":\"\",\"day\":3,\"date\":\"15.01.2027\",\"time\":\"10:45\",\"done\":false,\"remind\":false,\"notification\":null,\"due\":null},{\"kind\":\"orari\",\"id\":\"1798200000008\",\"subject\":\"Matematikë\",\"note\":\"\",\"grade\":\"\",\"day\":4,\"date\":\"15.01.2027\",\"time\":\"08:00\",\"done\":false,\"remind\":false,\"notification\":null,\"due\":null},{\"kind\":\"orari\",\"id\":\"1798200000009\",\"subject\":\"Edukatë fizike\",\"note\":\"\",\"grade\":\"\",\"day\":4,\"date\":\"15.01.2027\",\"time\":\"12:10\",\"done\":false,\"remind\":false,\"notification\":null,\"due\":null},{\"kind\":\"orari\",\"id\":\"1798200000010\",\"subject\":\"Shkolla Digjitale - React Native\",\"note\":\"\",\"grade\":\"\",\"day\":5,\"date\":\"15.01.2027\",\"time\":\"10:00\",\"done\":false,\"remind\":false,\"notification\":null,\"due\":null},{\"kind\":\"orari\",\"id\":\"1798200000011\",\"subject\":\"Përsëritje javore\",\"note\":\"\",\"grade\":\"\",\"day\":6,\"date\":\"15.01.2027\",\"time\":\"17:00\",\"done\":false,\"remind\":false,\"notification\":null,\"due\":null},{\"kind\":\"detyrat\",\"id\":\"1798200000012\",\"subject\":\"Matematikë\",\"note\":\"Ushtrimet 1-8, ekuacionet kuadratike\",\"grade\":\"\",\"day\":0,\"date\":\"11.01.2027\",\"time\":\"08:00\",\"done\":false,\"remind\":false,\"notification\":null,\"due\":1799650800000},{\"kind\":\"detyrat\",\"id\":\"1798200000013\",\"subject\":\"Programim\",\"note\":\"Aplikacion me listë detyrash në React Native\",\"grade\":\"\",\"day\":0,\"date\":\"18.01.2027\",\"time\":\"23:00\",\"done\":false,\"remind\":false,\"notification\":null,\"due\":1800309600000},{\"kind\":\"detyrat\",\"id\":\"1798200000014\",\"subject\":\"Gjuhë shqipe\",\"note\":\"Ese: Qyteti im, Prizreni\",\"grade\":\"\",\"day\":0,\"date\":\"25.01.2027\",\"time\":\"09:40\",\"done\":false,\"remind\":false,\"notification\":null,\"due\":1800866400000},{\"kind\":\"detyrat\",\"id\":\"1798200000015\",\"subject\":\"Histori\",\"note\":\"Prezantim për Lidhjen e Prizrenit\",\"grade\":\"\",\"day\":0,\"date\":\"21.12.2026\",\"time\":\"11:20\",\"done\":true,\"remind\":false,\"notification\":null,\"due\":1797848400000},{\"kind\":\"provimet\",\"id\":\"1798200000016\",\"subject\":\"Fizikë\",\"note\":\"Ligjet e Njutonit\",\"grade\":\"\",\"day\":0,\"date\":\"20.01.2027\",\"time\":\"10:30\",\"done\":false,\"remind\":false,\"notification\":null,\"due\":1800437400000},{\"kind\":\"provimet\",\"id\":\"1798200000017\",\"subject\":\"Gjuhë angleze\",\"note\":\"Kohët e foljeve dhe fjalori, njësia 5\",\"grade\":\"\",\"day\":0,\"date\":\"02.02.2027\",\"time\":\"08:00\",\"done\":false,\"remind\":false,\"notification\":null,\"due\":1801551600000},{\"kind\":\"notat\",\"id\":\"1798200000018\",\"subject\":\"Matematikë\",\"note\":\"\",\"grade\":\"5\",\"day\":0,\"date\":\"15.01.2027\",\"time\":\"08:00\",\"done\":false,\"remind\":false,\"notification\":null,\"due\":null},{\"kind\":\"notat\",\"id\":\"1798200000019\",\"subject\":\"Informatikë\",\"note\":\"\",\"grade\":\"5\",\"day\":0,\"date\":\"15.01.2027\",\"time\":\"08:00\",\"done\":false,\"remind\":false,\"notification\":null,\"due\":null},{\"kind\":\"notat\",\"id\":\"1798200000020\",\"subject\":\"Gjuhë shqipe\",\"note\":\"\",\"grade\":\"4\",\"day\":0,\"date\":\"15.01.2027\",\"time\":\"08:00\",\"done\":false,\"remind\":false,\"notification\":null,\"due\":null},{\"kind\":\"notat\",\"id\":\"1798200000021\",\"subject\":\"Fizikë\",\"note\":\"\",\"grade\":\"3\",\"day\":0,\"date\":\"15.01.2027\",\"time\":\"08:00\",\"done\":false,\"remind\":false,\"notification\":null,\"due\":null},{\"kind\":\"notat\",\"id\":\"1798200000022\",\"subject\":\"Gjuhë angleze\",\"note\":\"\",\"grade\":\"5\",\"day\":0,\"date\":\"15.01.2027\",\"time\":\"08:00\",\"done\":false,\"remind\":false,\"notification\":null,\"due\":null}]"
+  }
+ },
+ "Ensar Sahiti": {
+  "seed": {
+   "neon-jump-best-score": "185"
+  }
+ },
+ "Dalmat Shabani": {
+  "seed": {
+   "hasCompletedOnboarding": "true",
+   "userProfile": "{\"name\":\"Arta Krasniqi\",\"username\":\"arta\",\"location\":\"Prishtinë, Kosovë\",\"memberSince\":\"2026\",\"summary\":{\"financialHealth\":\"Healthy\",\"savingsRate\":20,\"topGoal\":\"Të kursej për një laptop\",\"riskLevel\":\"Low\"},\"stats\":[]}",
+   "userInterests": "technology, design, finance",
+   "userSkills": "coding, JavaScript, communication, Excel, teamwork",
+   "userGoals": "Të kursej për një laptop, të mësoj coding, të gjej një praktikë",
+   "userFinance": "{\"income\":850,\"expenses\":340,\"savings\":170,\"currency\":\"USD\",\"categories\":[{\"id\":\"1\",\"name\":\"Ushqim\",\"amount\":180,\"percent\":53,\"icon\":\"cash-outline\",\"color\":\"#2563EB\"},{\"id\":\"2\",\"name\":\"Transport (autobus)\",\"amount\":35,\"percent\":10,\"icon\":\"cash-outline\",\"color\":\"#F59E0B\"},{\"id\":\"3\",\"name\":\"Telefon dhe internet\",\"amount\":20,\"percent\":6,\"icon\":\"cash-outline\",\"color\":\"#10B981\"},{\"id\":\"4\",\"name\":\"Kurse dhe libra\",\"amount\":60,\"percent\":18,\"icon\":\"cash-outline\",\"color\":\"#8B5CF6\"},{\"id\":\"5\",\"name\":\"Kafe me shoqëri\",\"amount\":45,\"percent\":13,\"icon\":\"cash-outline\",\"color\":\"#EF4444\"}]}"
+  }
+ },
+ "Amar Buzoku": {
+  "seed": {}
+ },
+ "Yll Gashi": {
+  "seed": {}
+ },
+ "Dren Kryeziu": {
+  "seed": {}
+ },
+ "Usame Mjekiqi": {
+  "seed": {
+   "favorites": "[{\"idDrink\":\"12862\",\"strDrink\":\"Aloha Fruit punch\",\"strCategory\":\"Punch / Party Drink\",\"strAlcoholic\":\"Non alcoholic\",\"strDrinkThumb\":\"https://www.thecocktaildb.com/images/media/drink/wsyvrt1468876267.jpg\"},{\"idDrink\":\"12710\",\"strDrink\":\"Apple Berry Smoothie\",\"strCategory\":\"Other / Unknown\",\"strAlcoholic\":\"Non alcoholic\",\"strDrinkThumb\":\"https://www.thecocktaildb.com/images/media/drink/xwqvur1468876473.jpg\"},{\"idDrink\":\"12560\",\"strDrink\":\"Afterglow\",\"strCategory\":\"Cocktail\",\"strAlcoholic\":\"Non alcoholic\",\"strDrinkThumb\":\"https://www.thecocktaildb.com/images/media/drink/vuquyv1468876052.jpg\"}]"
+  }
+ },
+ "Anes Shefki Vitija": {
+  "seed": {}
+ },
+ "Yll Jusufi": {
+  "seed": {}
+ },
+ "Amant Zabeli": {
+  "seed": {
+   "atmos.prefs.v7": "{\"units\":\"metric\",\"use24h\":true,\"motion\":true,\"showHint\":true}",
+   "atmos.saved.v7": "[{\"key\":\"42.214,20.740\",\"name\":\"Prizren\",\"state\":\"\",\"country\":\"XK\",\"lat\":42.2139,\"lon\":20.7397},{\"key\":\"42.659,20.288\",\"name\":\"Peja\",\"state\":\"\",\"country\":\"XK\",\"lat\":42.6593,\"lon\":20.2883},{\"key\":\"42.380,20.431\",\"name\":\"Gjakova\",\"state\":\"\",\"country\":\"XK\",\"lat\":42.3803,\"lon\":20.4308}]",
+   "atmos.recent.v7": "[{\"key\":\"42.891,20.866\",\"name\":\"Mitrovica\",\"state\":\"\",\"country\":\"XK\",\"lat\":42.8914,\"lon\":20.866},{\"key\":\"42.464,21.469\",\"name\":\"Gjilan\",\"state\":\"\",\"country\":\"XK\",\"lat\":42.4635,\"lon\":21.4694}]"
+  }
+ }
+}

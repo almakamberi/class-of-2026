@@ -3,7 +3,6 @@
     "Diar Dragusha": "apps/diar-dragusha/",
     "Drin Vllasi": "apps/drin-vllasi/",
     "Ensar Sahiti": "apps/ensar-sahiti/",
-    "Erjon Benquku": "apps/erjon-benquku/",
     "Amir Spahiu": "apps/amir-spahiu/",
     "Dalmat Shabani": "apps/dalmat-shabani/",
     "Olis Jashari": "apps/olis-jashari/",
@@ -29,6 +28,7 @@
     "Bled Hoxha": "apps/bled-hoxha/"
   },
   "left": {
+    "Erjon Benquku": "its game server (a temporary tunnel) is offline",
     "Leart Obertinca": "desktop app, not a phone build",
     "Gerti Calaj": "desktop app, not a phone build",
     "Robert Haxhiu": "desktop app, not a phone build",
